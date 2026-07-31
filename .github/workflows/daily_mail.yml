@@ -18,6 +18,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
       - name: Run Screener and Send Email
         env:
           SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
